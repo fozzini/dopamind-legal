@@ -45,7 +45,7 @@
   <div class="card">
     <div class="lang">Français</div>
     <h1>Politique de confidentialité</h1>
-    <p class="meta">MapLink · Dernière mise à jour : 18 décembre 2026</p>
+    <p class="meta">MapLink · Dernière mise à jour : 21 décembre 2026</p>
 
     <p><span class="pill">En résumé : aucune donnée collectée</span></p>
     <p class="muted">MapLink fonctionne <strong>sur ton appareil</strong>. Il n'y a ni compte, ni serveur du développeur, ni analytics, ni publicité, ni suivi. Le développeur ne reçoit aucune donnée te concernant.</p>
@@ -54,19 +54,27 @@
     <p>MapLink ouvre dans ton app de cartes préférée les liens de lieux reçus ou copiés (liens courts de services de cartes). Elle est aussi disponible via une extension de partage (Share) et une extension Safari.</p>
 
     <h2>Données stockées sur ton appareil</h2>
-    <p>Seul ton réglage de langue est enregistré, localement, dans les préférences de l'application (UserDefaults), partagées entre l'app et ses extensions via un App Group (<code>group.com.dopamindapp.mapjump</code>). Ces données ne quittent pas ton appareil.</p>
+    <p>Sont enregistrés, localement, sur ton iPhone :</p>
+    <ul>
+      <li>ton réglage de langue, dans les préférences de l'application (UserDefaults), partagées entre l'app et ses extensions via un App Group (<code>group.com.dopamindapp.mapjump</code>) ;</li>
+      <li>la date de premier lancement, utilisée pour l'essai gratuit de 7 jours, et l'état de ton achat (débloqué ou non), stockés dans le Trousseau (Keychain) de l'iPhone.</li>
+    </ul>
+    <p>Ces données ne quittent pas ton appareil. La date de premier lancement reste dans le Keychain même après désinstallation de l'application, ce qui empêche un nouvel essai en réinstallant. Le Keychain n'est pas synchronisé via iCloud.</p>
 
     <h2>Accès réseau : résolution des liens courts</h2>
     <p>Pour connaître le lieu derrière un lien court, l'application envoie une requête HTTP (session éphémère, sans cookies ni stockage persistant) <strong>au service qui a émis ce lien</strong> (par exemple le service de liens du fournisseur de cartes concerné). Le lien que tu soumets est donc transmis à ce service, avec les informations techniques habituelles d'une requête web (adresse IP, par exemple). Ce service applique sa propre politique de confidentialité. Le résultat est ensuite ouvert dans une app de cartes. <strong>Le développeur de MapLink ne reçoit ni ces liens, ni ces requêtes, ni leur résultat.</strong></p>
+
+    <h2>Achats</h2>
+    <p>Le paiement est traité par Apple. Le développeur ne reçoit que des rapports de ventes agrégés et anonymes.</p>
 
     <h2>Permissions</h2>
     <p>MapLink ne demande aucune permission sensible : ni localisation, ni contacts, ni photos, ni notifications.</p>
 
     <h2>Ce que nous n'utilisons pas</h2>
-    <p>Aucun analytics, aucune publicité, aucun rapport de plantage, aucun achat intégré, aucun SDK tiers, aucun compte utilisateur, aucun backend.</p>
+    <p>Aucun analytics, aucune publicité, aucun rapport de plantage, aucun SDK tiers, aucun compte utilisateur, aucun backend.</p>
 
     <h2>Tes droits (RGPD)</h2>
-    <p>Le développeur ne collectant aucune donnée personnelle, il n'y en a aucune à consulter, rectifier ou effacer de notre côté. Tu peux supprimer le réglage local en désinstallant l'application. Pour toute demande relative au RGPD (accès, rectification, effacement, opposition, réclamation auprès de la CNIL ou de l'autorité de ton pays), écris-nous à l'adresse ci-dessous. Pour les requêtes traitées par les services de liens courts, adresse-toi directement à ces services.</p>
+    <p>Le développeur ne collectant aucune donnée personnelle, il n'y en a aucune à consulter, rectifier ou effacer de notre côté. La désinstallation supprime le réglage de langue, mais la date de premier lancement reste dans le Keychain de l'iPhone, même après désinstallation (voir « Données stockées sur ton appareil »). Pour toute demande relative au RGPD (accès, rectification, effacement, opposition, réclamation auprès de la CNIL ou de l'autorité de ton pays), écris-nous à l'adresse ci-dessous. Pour les requêtes traitées par les services de liens courts, adresse-toi directement à ces services.</p>
 
     <h2>Enfants</h2>
     <p>MapLink est utilisable par tous les âges. Elle ne collecte aucune donnée, y compris celles des enfants.</p>
@@ -84,7 +92,7 @@
   <div class="card">
     <div class="lang">English</div>
     <h1>Privacy Policy</h1>
-    <p class="meta">MapLink · Last updated: December 18, 2026</p>
+    <p class="meta">MapLink · Last updated: December 21, 2026</p>
 
     <p><span class="pill">In short: no data collected</span></p>
     <p class="muted">MapLink runs <strong>on your device</strong>. There is no account, no developer server, no analytics, no ads and no tracking. The developer receives no data about you.</p>
@@ -93,19 +101,27 @@
     <p>MapLink opens place links you receive or copy (short links from map services) in your preferred maps app. It is also available through a Share extension and a Safari extension.</p>
 
     <h2>Data stored on your device</h2>
-    <p>Only your language setting is stored, locally, in the app's preferences (UserDefaults), shared between the app and its extensions through an App Group (<code>group.com.dopamindapp.mapjump</code>). This data does not leave your device.</p>
+    <p>The following is stored locally on your iPhone:</p>
+    <ul>
+      <li>your language setting, in the app's preferences (UserDefaults), shared between the app and its extensions through an App Group (<code>group.com.dopamindapp.mapjump</code>);</li>
+      <li>the first-launch date, used for the 7-day free trial, and your purchase status (unlocked or not), stored in the iPhone's Keychain.</li>
+    </ul>
+    <p>This data does not leave your device. The first-launch date stays in the Keychain even after the app is uninstalled, which prevents a new trial when reinstalling. The Keychain is not synced via iCloud.</p>
 
     <h2>Network access: resolving short links</h2>
     <p>To find the place behind a short link, the app sends an HTTP request (ephemeral session, no cookies or persistent storage) <strong>to the service that issued the link</strong> (for example the link service of the map provider concerned). The link you submit is therefore sent to that service, along with the usual technical details of a web request (such as your IP address). That service applies its own privacy policy. The result is then opened in a maps app. <strong>The MapLink developer does not receive these links, these requests or their result.</strong></p>
+
+    <h2>Purchases</h2>
+    <p>Payment is processed by Apple. The developer receives only aggregated, anonymous sales reports.</p>
 
     <h2>Permissions</h2>
     <p>MapLink requests no sensitive permission: no location, contacts, photos or notifications.</p>
 
     <h2>What we do not use</h2>
-    <p>No analytics, no ads, no crash reporting, no in-app purchases, no third-party SDKs, no user accounts, no backend.</p>
+    <p>No analytics, no ads, no crash reporting, no third-party SDKs, no user accounts, no backend.</p>
 
     <h2>Your rights (GDPR)</h2>
-    <p>Since the developer collects no personal data, there is nothing on our side to access, correct or erase. You can remove the local setting by uninstalling the app. For any GDPR request (access, rectification, erasure, objection, complaint to your data protection authority), email us at the address below. For requests handled by short-link services, contact those services directly.</p>
+    <p>Since the developer collects no personal data, there is nothing on our side to access, correct or erase. Uninstalling the app removes the language setting, but the first-launch date stays in the iPhone's Keychain even after uninstalling (see "Data stored on your device"). For any GDPR request (access, rectification, erasure, objection, complaint to your data protection authority), email us at the address below. For requests handled by short-link services, contact those services directly.</p>
 
     <h2>Children</h2>
     <p>MapLink can be used by all ages. It collects no data, including from children.</p>
